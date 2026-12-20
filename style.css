@@ -279,6 +279,22 @@ a.card:hover { transform: translate(8px, 8px); box-shadow: 0 0 0 var(--ink); bac
 .dance__video { grid-column: 1 / -1; }
 .dance__title { font-size: clamp(2.25rem, 4.2vw, 4rem); overflow-wrap: anywhere; margin-bottom: 1.5rem; }
 
+.bridge {
+  background: var(--paper); color: var(--ink);
+  border: 3px solid var(--paper);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  margin-top: 2rem;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 2rem 3rem;
+}
+.bridge .kicker { color: var(--signal); }
+.bridge__title { font-size: clamp(2.25rem, 4.2vw, 4rem); overflow-wrap: anywhere; margin-bottom: 1.5rem; }
+.bridge__links { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin-top: .5rem; }
+.bridge__shots { align-content: start; }
+
+@media (max-width: 900px) {
+  .bridge { grid-template-columns: minmax(0,1fr); }
+}
+
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: minmax(200px, 1fr) 2fr; gap: 2rem; align-items: start; }
 .lede { font-size: clamp(1.1rem, 2vw, 1.4rem); }
